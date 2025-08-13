@@ -1,6 +1,7 @@
 # OLED Animations With an Arduino/ESP
 ## Examples
-![Demo](https://raw.githubusercontent.com/Pen5w5gu/Lazy_Animation_ESP32/master/demo/demo.gif)
+<img width="576" height="1024" alt="image" src="https://github.com/user-attachments/assets/abe0d066-35c5-44c0-9b87-84d073e795ec" />
+
 
 ## Turtorial
 
